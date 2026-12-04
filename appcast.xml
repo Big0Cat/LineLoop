@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>LineLoop</title>
+    <item>
+      <title>LineLoop 1.1.0</title>
+      <pubDate>Fri, 04 Dec 2026 07:18:11 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>LineLoop 1.1.0&lt;br/&gt;
+&lt;br/&gt;
+- 点右侧英文单词即可查询中英文释义、音标。支持美式、英式的系统发音，以及慢速跟读；有美式发音资料的单词会显示音节和主重音。&lt;br/&gt;
+- 将单词和原句收藏到英语笔记。支持搜索、添加自己的笔记和重新听发音。&lt;br/&gt;
+- 新增 Sparkle 更新检查。在「LineLoop」菜单里可以选择「检查更新…」。已有 1.0.3 的用户需要手动安装此版本一次。&lt;br/&gt;
+&lt;br/&gt;
+适用于 Apple 芯片 Mac，macOS 15 或更新版本。此构建使用临时签名，未经过 Apple 公证。</description>
+      <enclosure url="https://github.com/Big0Cat/LineLoop/releases/download/v1.1.0/LineLoop-1.1.0-macos-arm64.zip" sparkle:edSignature="PU9Lw68zFFRXRR17UFkjsRYy1ygl+GGpdqfbIL2AzC4aChReSd6/xUKi7Bk6Yef9HOd9fQ+/73ZqqktRYGvyBw==" length="205091793" type="application/octet-stream"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: J0rkrEvipkpaToxv+7etf7BrFu1HCv9RaooBJvnUVmNLmqKyblduE2+LYoVTHs1QMJ9belxUke11eESXJVsIDA==
+length: 1692
+-->
