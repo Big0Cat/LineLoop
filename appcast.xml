@@ -4,21 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>LineLoop</title>
     <item>
-      <title>LineLoop 1.2.5</title>
-      <pubDate>Mon, 07 Dec 2026 02:42:06 GMT</pubDate>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+      <title>LineLoop 1.3.2</title>
+      <pubDate>Mon, 07 Dec 2026 11:57:43 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>- 单击句子卡片，从句首播放。双击英文单词查看释义、音标和发音。&lt;br/&gt;
-- 新增置顶迷你播放器。隐藏视频画面，保留播放、切句、重播、单句循环和倍速。&lt;br/&gt;
-- 可一次导入多个视频，并在视频库中切换。可修改字幕和中文译文，也能调整断句、拆分或合并句子。&lt;br/&gt;
-- 英语笔记支持通过云盘文件夹或 Notion 在多台 Mac 间同步。Notion 提供手机复习视图，LineLoop 内有首次绑定和连接已有词库的教程。&lt;br/&gt;
+      <description>- 新增在线素材库。刷新即可获取 16 条跟读素材，其中 12 段新素材覆盖开发协作、产品设计、UI／UX 和互联网数据分析。&lt;br/&gt;
+- 素材制作整合进 LineLoop。可从「我的视频」直接选取片段，生成和修订逐句英文字幕，再加入「我的视频」练习。&lt;br/&gt;
+- 素材制作支持预览 YouTube 链接、导入本地视频、剪辑有下载授权的原片，以及上架到自己配置的 Cloudinary 素材库。&lt;br/&gt;
 &lt;br/&gt;
-需要 Apple 芯片 Mac 和 macOS 15 或更新版本。此构建使用临时签名，未经过 Apple 公证。已安装 1.1.0 的用户可在 LineLoop 菜单中选择「检查更新…」。从 1.0.3 升级需手动下载一次。</description>
-      <enclosure url="https://github.com/Big0Cat/LineLoop/releases/download/v1.2.5/LineLoop-1.2.5-macos-arm64.zip" sparkle:edSignature="z9PS4ZjCpSJOUvFtQHc6zGYiNWcanPs2875frnCoOk489gOl82/nFfiUKPe+OyWC1YY4FQd5sGqpujUTS5jRBw==" length="205380014" type="application/octet-stream"></enclosure>
+系统要求：Apple 芯片，macOS 15 或更新版本。</description>
+      <enclosure url="https://github.com/Big0Cat/LineLoop/releases/download/v1.3.2/LineLoop-1.3.2-macos-arm64.zip" sparkle:edSignature="W7UZkOm9h1rLY8Ff6zJyuu1SifvtvnJwh5yYRzyKZjedNMbJmDFvXlgbnSFscVv/3SpmewlNCTWuYrqWH04QAg==" length="205714513" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: F8AJcJNX5SmbTdKY5fOazSPAvy231Z49EjxXZhKUlqqR21QZqHQVmZVfWbXAn6YG7vn0vBVyUT24HtID1bLIDA==
-length: 1862
+edSignature: romyna/+nPC5u7l5B94sOnCefUCVDsGR6g8uAi9kvWpoOceSGvgYMaGf8TxLmRjDzJBguwR5bXCfp0SEdOn3Bw==
+length: 1629
 -->
