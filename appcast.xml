@@ -4,20 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>LineLoop</title>
     <item>
-      <title>LineLoop 1.3.2</title>
-      <pubDate>Mon, 07 Dec 2026 11:57:43 GMT</pubDate>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <title>LineLoop 1.3.3</title>
+      <pubDate>Fri, 18 Dec 2026 12:09:33 GMT</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>- 新增在线素材库。刷新即可获取 16 条跟读素材，其中 12 段新素材覆盖开发协作、产品设计、UI／UX 和互联网数据分析。&lt;br/&gt;
-- 素材制作整合进 LineLoop。可从「我的视频」直接选取片段，生成和修订逐句英文字幕，再加入「我的视频」练习。&lt;br/&gt;
-- 素材制作支持预览 YouTube 链接、导入本地视频、剪辑有下载授权的原片，以及上架到自己配置的 Cloudinary 素材库。&lt;br/&gt;
+      <description>英语笔记新增「添加单词」。可以直接输入英文单词，也可以附上自己的备注。保存后可查看释义、听发音，并通过已设置的笔记同步方式同步。&lt;br/&gt;
 &lt;br/&gt;
-系统要求：Apple 芯片，macOS 15 或更新版本。</description>
-      <enclosure url="https://github.com/Big0Cat/LineLoop/releases/download/v1.3.2/LineLoop-1.3.2-macos-arm64.zip" sparkle:edSignature="W7UZkOm9h1rLY8Ff6zJyuu1SifvtvnJwh5yYRzyKZjedNMbJmDFvXlgbnSFscVv/3SpmewlNCTWuYrqWH04QAg==" length="205714513" type="application/octet-stream"></enclosure>
+适用于 Apple 芯片 Mac，macOS 15 或更新版本。</description>
+      <enclosure url="https://github.com/Big0Cat/LineLoop/releases/download/v1.3.3/LineLoop-1.3.3-macos-arm64.zip" sparkle:edSignature="PLzPtRlTEriGK1lSQyhocMT4mT835ZtDsVbaGdTGsobyEVU4fpFG3PmOBcCBCUpjAX7GDT6Lei3GvDeGPjw9AA==" length="205727236" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: romyna/+nPC5u7l5B94sOnCefUCVDsGR6g8uAi9kvWpoOceSGvgYMaGf8TxLmRjDzJBguwR5bXCfp0SEdOn3Bw==
-length: 1629
+edSignature: Cqk6BeTeK3NjaaIlZroXmEF35kkiyk4QHiEw52PmtBoJD13D38MqQDobvDQolYEv1OMsVmw8mwDo1jvx8pJNBg==
+length: 1333
 -->
