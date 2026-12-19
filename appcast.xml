@@ -4,18 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>LineLoop</title>
     <item>
-      <title>LineLoop 1.3.3</title>
-      <pubDate>Fri, 18 Dec 2026 12:09:33 GMT</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+      <title>LineLoop 1.3.4</title>
+      <pubDate>Sat, 19 Dec 2026 03:31:52 GMT</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>英语笔记新增「添加单词」。可以直接输入英文单词，也可以附上自己的备注。保存后可查看释义、听发音，并通过已设置的笔记同步方式同步。&lt;br/&gt;
+      <description>英语笔记改进了多台 Mac 之间的 Notion 双向同步。打开笔记时会自动拉取新词、原句、备注和移除记录。即使上传失败，已经收到的词条也会保存在本机。&lt;br/&gt;
+&lt;br/&gt;
+在原 Mac 选择「英语笔记 → 笔记同步 → 复制 Notion 词库链接」，在另一台 Mac 的「Notion 同步设置与教程」中选择「连接已有词库」。两边显示的词库编号末六位应当相同。&lt;br/&gt;
+&lt;br/&gt;
+「从 Notion 拉取」可单独接收云端变更。「立即同步」可同时合并本机与云端变更。请在 LineLoop 中编辑词条，手机 Notion 可用于复习。&lt;br/&gt;
 &lt;br/&gt;
 适用于 Apple 芯片 Mac，macOS 15 或更新版本。</description>
-      <enclosure url="https://github.com/Big0Cat/LineLoop/releases/download/v1.3.3/LineLoop-1.3.3-macos-arm64.zip" sparkle:edSignature="PLzPtRlTEriGK1lSQyhocMT4mT835ZtDsVbaGdTGsobyEVU4fpFG3PmOBcCBCUpjAX7GDT6Lei3GvDeGPjw9AA==" length="205727236" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/Big0Cat/LineLoop/releases/download/v1.3.4/LineLoop-1.3.4-macos-arm64.zip" sparkle:edSignature="twWuHoWVCo0sFzzJtfj3viy/WTgDSHw7MekSwXeto1S5CFSc4umodOrDU4hMg4YMMp3MXerkoDgdezFA1QLZBw==" length="205757262" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Cqk6BeTeK3NjaaIlZroXmEF35kkiyk4QHiEw52PmtBoJD13D38MqQDobvDQolYEv1OMsVmw8mwDo1jvx8pJNBg==
-length: 1333
+edSignature: 0odGNG1lscLDgu5yMxiB8PnLkrcmJP4GBRvTb3eeVTKmroF9PmXfU0/gjqVLZ7PpU/udbhGDXzytThlKB6s8Aw==
+length: 1794
 -->
