@@ -4,20 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>LineLoop</title>
     <item>
-      <title>LineLoop 1.3.5</title>
-      <pubDate>Tue, 29 Dec 2026 09:29:44 GMT</pubDate>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>1.3.5</sparkle:shortVersionString>
+      <title>LineLoop 1.3.6</title>
+      <pubDate>Thu, 31 Dec 2026 09:27:05 GMT</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.3.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>修复了迷你播放器移到副屏后窗口变大、播放控件超出屏幕的问题。拖动小窗顶部到另一块显示器，松手后小窗会保持紧凑。点右上角的「返回完整窗口」即可恢复原来的窗口大小和位置。&lt;br/&gt;
+      <description>整段播放时，右侧句子列表会自动滚动并高亮当前句。拖动进度条或隐藏英文，也能找到正在听的那一句。&lt;br/&gt;
 &lt;br/&gt;
-跟读时减少了内存占用。词典、素材库和素材播放器会在首次使用时加载，点发音时才启动语音引擎。&lt;br/&gt;
+单击右侧句子开始跟读。想接着往下听，点主播放键「继续整段」即可从当前位置继续。单句暂停或处于跟读间隔时也能切换。下次点句子，仍会沿用你的循环设置。&lt;br/&gt;
+&lt;br/&gt;
+空格键可以暂停或继续当前模式。使用迷你播放器时，点中间的播放键即可从单句切回整段。&lt;br/&gt;
 &lt;br/&gt;
 适用于 Apple 芯片 Mac，需 macOS 15 或更新版本。</description>
-      <enclosure url="https://github.com/Big0Cat/LineLoop/releases/download/v1.3.5/LineLoop-1.3.5-macos-arm64.zip" sparkle:edSignature="w+f465UYSihB8SIwYj21jTyAkHxUPQndfiskIgwiBwMx8uUdYhe78zYixsxbzDRIJbAQ9Q+Eg0WrlucEm4MuDw==" length="205759337" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/Big0Cat/LineLoop/releases/download/v1.3.6/LineLoop-1.3.6-macos-arm64.zip" sparkle:edSignature="mqEs3qBDtpQLndGEXwvhCjkOrr9TSsDLi5I/6rDQqhn6e0pdf8hx9Q/azdo7rz9f8uMvXrLk/dr9gdCP1GYrBA==" length="205776569" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: tsT8O33RHpfBDPLuxUsuGqzA/vw4mjV6qYE7W7FnS2IFNgh7zNeBYN50pRDInAAD8/QuYCad3CJyXeQV86AnDg==
-length: 1553
+edSignature: n++19N+CPzzB7FDtYdGADW1Y4sW5SeHpML3uaYdOhmdXdkLrWjx42nBSJomjDmkwhl+brHvTfLYkxfjz80x1DA==
+length: 1676
 -->
